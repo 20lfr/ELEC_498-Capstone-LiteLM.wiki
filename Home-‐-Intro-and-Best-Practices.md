@@ -19,11 +19,11 @@ Design considerations are grouped into:
 
 Each item contains:
 * DESIGN CONSIDERATION
-* * What needs to be decided.
+*> What needs to be decided.
 * DECISION
-* * The choice the team agreed on.
+*> The choice the team agreed on.
 * RATIONALE
-* * Why this choice was made (performance, resources, complexity, feasibility).
+*> Why this choice was made (performance, resources, complexity, feasibility).
 
 Update Policy
 Update this wiki whenever:
