@@ -9,8 +9,6 @@ This document ensures every choice is:
 * Visible to all team members
 It prevents ambiguity and keeps the project aligned as the architecture evolves.
 
-***
-
 ## How This Document Works
 Design considerations are grouped into:
 1. System Architecture
