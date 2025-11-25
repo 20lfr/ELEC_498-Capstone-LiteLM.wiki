@@ -1,5 +1,4 @@
-# 📘 Design Considerations & Decisions Log
-## Purpose
+# Purpose
 This wiki serves as the central record for all major design choices in LiteLM.
 Because the PS and PL teams work in parallel, decisions can easily get lost across meetings, commits, or messages.
 This document ensures every choice is:
@@ -9,7 +8,7 @@ This document ensures every choice is:
 * Visible to all team members
 It prevents ambiguity and keeps the project aligned as the architecture evolves.
 
-## How This Document Works
+# How This Document Works
 Design considerations are grouped into:
 1. System Architecture
 2. PS ↔ PL Interfaces & Data Movement
