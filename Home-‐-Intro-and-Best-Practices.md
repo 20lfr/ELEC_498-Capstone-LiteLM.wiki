@@ -1,4 +1,4 @@
-``# 📘 Design Considerations & Decisions Log
+# 📘 Design Considerations & Decisions Log
 ## Purpose
 This wiki serves as the central record for all major design choices in LiteLM.
 Because the PS and PL teams work in parallel, decisions can easily get lost across meetings, commits, or messages.
